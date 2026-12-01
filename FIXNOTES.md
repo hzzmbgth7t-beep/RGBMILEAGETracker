@@ -1,9 +1,9 @@
-# FIXNOTES — v2.1.6l-wc10-f30-rc1
+# FIXNOTES — v2.1.6l-wc10-f30-rc2
 
-Build: `v2.1.6l-wc10-f30-rc1`  
+Build: `v2.1.6l-wc10-f30-rc2`  
 Status: `Release candidate — pending user validation`  
-Cache: `216lwc10f30rc1`  
-Source baseline: accepted `v2.1.6l-wc10-f29`  
+Cache: `216lwc10f30rc2`  
+Source baseline: `v2.1.6l-wc10-f30-rc1`  
 
 ## Scope
 
@@ -190,3 +190,10 @@ TESTS/test_sync.py runs the app in Chromium against TESTS/mock_supabase.py: 33/3
 - initCloudSync opens the Cloud Sync screen on launch when there is no session and RGBM_CLOUD_SKIP_SIGNIN is not set; signing in (password or Face ID) clears the flag.
 - cloudSync now calls render() when the choice card is set while already on the Cloud Sync screen; cloudPush does the same for the Sync Paused card.
 - Test evidence: TESTS/test_rc3.py 12/12; TESTS/test_rc2.py 28/28; TESTS/test_sync.py 33/33 (two expectations updated for the new launch screen).
+
+## F30-RC2 additions
+
+- Ronnie's Circle K 11/30/2026 receipt (sunny photo, thermal print): "B89 [70/30]" was read as "BEY [70/30]" / "89 [78/38]", so no grade.
+- gradeFromLine(): a code line may lose its letter ("89 [70/30]") or show the blend in ( ); a stand-alone code must still have the letter.
+- receiptGradeSecondLook(): only when no grade was found on a fuel receipt — the line with a blend "[nn/nn]" (or the line above "PUMP No.") is cut from the 1000-px cleaned picture, enlarged and softened (two box-blur passes, threshold 200) and read again as a single line (PSM 7), up to 4 tries per line. Grade is filled only if a code is read; marked Check. Adds about 0.1–0.2 s.
+- Test evidence: TESTS/test_f30rc2.js (11/30 receipt: full photo, tight crop, wide crop, top half, low-res — 89 in all 5).

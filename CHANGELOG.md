@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v2.1.6l-wc10-f30-rc2 — 2026-12-01
+
+- Built from `v2.1.6l-wc10-f30-rc1` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).
+- Read Receipt grade: when no grade is found, the reader takes a second, closer look at the pump code line (for example Circle K's "B89 [70/30]"). Faint thermal print had turned "89" into letters. The grade is still only filled from what is printed on the receipt.
+
 ## v2.1.6l-wc10-f30-rc1 — 2026-11-08
 
 - Built from `v2.1.6l-wc10-f29` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).

@@ -1,8 +1,8 @@
 # RGB Mileage User Guide
 
-Build: `v2.1.6l-wc10-f30-rc1`
-Cache: `216lwc10f30rc1`
-Guide release: `v2.1.6l-wc10-f30-rc1`
+Build: `v2.1.6l-wc10-f30-rc2`
+Cache: `216lwc10f30rc2`
+Guide release: `v2.1.6l-wc10-f30-rc2`
 Source baseline: accepted `v2.1.6l-wc10-f29`
 Current status: `Release candidate — pending user validation`
 
@@ -10,7 +10,7 @@ Production URL:
 https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/
 
 Cache-busted URL for this build:
-https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc1
+https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc2
 
 The same guide is built into the app (Settings → User Guide). Both are generated from one source for every release.
 
