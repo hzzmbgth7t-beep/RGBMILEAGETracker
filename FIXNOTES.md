@@ -1,9 +1,9 @@
-# FIXNOTES — v2.1.6l-wc10-f30-rc2
+# FIXNOTES — v2.1.6l-wc10-f30-rc3
 
-Build: `v2.1.6l-wc10-f30-rc2`  
+Build: `v2.1.6l-wc10-f30-rc3`  
 Status: `Release candidate — pending user validation`  
-Cache: `216lwc10f30rc2`  
-Source baseline: `v2.1.6l-wc10-f30-rc1`  
+Cache: `216lwc10f30rc3`  
+Source baseline: `v2.1.6l-wc10-f30-rc2`  
 
 ## Scope
 
@@ -197,3 +197,11 @@ TESTS/test_sync.py runs the app in Chromium against TESTS/mock_supabase.py: 33/3
 - gradeFromLine(): a code line may lose its letter ("89 [70/30]") or show the blend in ( ); a stand-alone code must still have the letter.
 - receiptGradeSecondLook(): only when no grade was found on a fuel receipt — the line with a blend "[nn/nn]" (or the line above "PUMP No.") is cut from the 1000-px cleaned picture, enlarged and softened (two box-blur passes, threshold 200) and read again as a single line (PSM 7), up to 4 tries per line. Grade is filled only if a code is read; marked Check. Adds about 0.1–0.2 s.
 - Test evidence: TESTS/test_f30rc2.js (11/30 receipt: full photo, tight crop, wide crop, top half, low-res — 89 in all 5).
+
+## F30-RC3 additions
+
+- Ronn: "The Read receipt button should offer to take a picture or open the camera roll and select in every place where an image can be added".
+- pressButton() (Read Receipt, Add Another Part, Try Again, Scan Document) is now a plain button: one tap opens the sheet with **Take Photo** (camera) and **Choose From Photos**. Press-and-hold is gone. The sheet keeps real file inputs inside labels so iPhone opens the camera / photo picker from the tap.
+- Cancel on "Add Another Part" goes back to the Receipt Read sheet.
+- Vehicle Image (Add/Edit Vehicle): the plain file box is replaced by an **Add Image / Replace Image** button that opens the same sheet; the picture is kept until Save (VEH_PHOTO).
+- Test evidence: TESTS/test_f30rc3.py.

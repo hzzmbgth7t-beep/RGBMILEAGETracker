@@ -1,9 +1,9 @@
-# DEPLOYMENT — v2.1.6l-wc10-f30-rc2
+# DEPLOYMENT — v2.1.6l-wc10-f30-rc3
 
-Build: `v2.1.6l-wc10-f30-rc2`  
+Build: `v2.1.6l-wc10-f30-rc3`  
 Status: `Release candidate — pending user validation`  
-Cache: `216lwc10f30rc2`  
-Source baseline: `v2.1.6l-wc10-f30-rc1`  
+Cache: `216lwc10f30rc3`  
+Source baseline: `v2.1.6l-wc10-f30-rc2`  
 
 ## Locked package and README rules
 
@@ -39,9 +39,9 @@ Deploy only the 17 ZIP-root files to GitHub Pages. Do not deploy the eight suppo
 
 Open the cache-busting URL after deployment:
 
-https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc2
+https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc3
 
-Confirm displayed identity is `v2.1.6l-wc10-f30-rc2` and cache identity is `216lwc10f30rc2`.
+Confirm displayed identity is `v2.1.6l-wc10-f30-rc3` and cache identity is `216lwc10f30rc3`.
 
 ## First sign-in
 

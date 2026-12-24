@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v2.1.6l-wc10-f30-rc3 — 2026-12-24
+
+- Built from `v2.1.6l-wc10-f30-rc2` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).
+- Every place a picture can be added (Read Receipt, Add Another Part, Scan Document, Vehicle Image) now opens a choice on one tap: **Take Photo** or **Choose From Photos**. Press-and-hold is no longer needed.
+
 ## v2.1.6l-wc10-f30-rc2 — 2026-12-01
 
 - Built from `v2.1.6l-wc10-f30-rc1` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).

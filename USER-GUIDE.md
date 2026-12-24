@@ -1,8 +1,8 @@
 # RGB Mileage User Guide
 
-Build: `v2.1.6l-wc10-f30-rc2`
-Cache: `216lwc10f30rc2`
-Guide release: `v2.1.6l-wc10-f30-rc2`
+Build: `v2.1.6l-wc10-f30-rc3`
+Cache: `216lwc10f30rc3`
+Guide release: `v2.1.6l-wc10-f30-rc3`
 Source baseline: accepted `v2.1.6l-wc10-f29`
 Current status: `Release candidate — pending user validation`
 
@@ -10,7 +10,7 @@ Production URL:
 https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/
 
 Cache-busted URL for this build:
-https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc2
+https://hzzmbgth7t-beep.github.io/RGBMILEAGETracker/?v=216lwc10f30rc3
 
 The same guide is built into the app (Settings → User Guide). Both are generated from one source for every release.
 
@@ -70,7 +70,7 @@ Tap an **Add Vehicle** circle to add a vehicle. To change one, tap its circle, t
 - **Notes** shows as one row. Tap it to open it full size while you type; on the vehicle page, tap the notes to read them all and tap again to close.
 - Web addresses and email addresses typed in any **Notes** show as links when you view the vehicle or a record. Tap one to open it.
 - To show a short name instead of the full address, tap **Add Link** under the Notes box (or paste a web address into Notes). Enter the address and the name to show, then tap **Add Link**. When viewing, only the name appears; tap it to open the page. While editing, the link appears as `[Name](address)` and can be changed or deleted like any other text.
-- **Vehicle Image** is the circle photo. It syncs to your other devices.
+- **Vehicle Image** is the circle photo. Tap **Add Image** (or **Replace Image**), then **Take Photo** or **Choose From Photos**; tap **Save** to keep it. It syncs to your other devices.
 - **Acquisition Record** holds the purchase date, starting odometer, price, and seller.
 - **Status** is Active or Archived.
 
@@ -94,7 +94,7 @@ For fuel cost, set **Cost Source** to **Calculated** to work out the total from 
 
 ## Scanning receipts
 
-On a new Fuel or Maintenance entry, use the green **Read Receipt** button beside the form title. **Tap** it to take a photo with the camera. **Press and hold** it until it says **Release for Photos**, let go, then tap **Choose From Photos** to pick a receipt picture from your camera roll.
+On a new Fuel or Maintenance entry, tap the green **Read Receipt** button beside the form title, then tap **Take Photo** to use the camera or **Choose From Photos** to pick a receipt picture from your camera roll.
 
 1. Lay the receipt flat in good light and fill the screen with it.
 2. A **Crop Receipt** screen opens. Drag the corners or edges so only the receipt is inside the frame; crop out other papers or anything confusing. **Rotate ↻**, **Auto Frame** and **Whole Picture** are there too. Tap **Read Receipt**.
@@ -116,7 +116,7 @@ What gets filled in, and other tips:
 
 Pictures are stored with your data: on your phone, and in your private cloud account when you are signed in (just like vehicle photos). Nothing else to set up.
 
-**Add an insurance document:** open an Insurance entry and use the green **Scan Document** button beside the title. **Tap** it for the camera, or **press and hold** until it says **Release for Photos**, let go, then tap **Choose From Photos** to pick a picture on your phone.
+**Add an insurance document:** open an Insurance entry and tap the green **Scan Document** button beside the title, then tap **Take Photo** or **Choose From Photos**.
 
 Then:
 
