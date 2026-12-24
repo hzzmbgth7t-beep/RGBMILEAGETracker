@@ -1879,3 +1879,5 @@ body.kb-open #app.app-screen:not(.screen-home) > .bottom-nav{display:none!import
 
 /* F29 RC26: Add Link button under Notes */
 .note-link-btn{margin:6px 0 0!important;width:auto!important;min-height:36px;padding:6px 14px!important}
+/* F30-RC4: while typing in the Other pop-up, keep it at the top of the screen, above the keyboard */
+body.kb-open .other-modal-backdrop{align-items:flex-start!important;padding-top:max(16px,env(safe-area-inset-top))!important}

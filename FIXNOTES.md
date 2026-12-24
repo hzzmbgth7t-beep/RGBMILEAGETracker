@@ -1,9 +1,9 @@
-# FIXNOTES — v2.1.6l-wc10-f30-rc3
+# FIXNOTES — v2.1.6l-wc10-f30-rc4
 
-Build: `v2.1.6l-wc10-f30-rc3`  
+Build: `v2.1.6l-wc10-f30-rc4`  
 Status: `Release candidate — pending user validation`  
-Cache: `216lwc10f30rc3`  
-Source baseline: `v2.1.6l-wc10-f30-rc2`  
+Cache: `216lwc10f30rc4`  
+Source baseline: `v2.1.6l-wc10-f30-rc3`  
 
 ## Scope
 
@@ -205,3 +205,10 @@ TESTS/test_sync.py runs the app in Chromium against TESTS/mock_supabase.py: 33/3
 - Cancel on "Add Another Part" goes back to the Receipt Read sheet.
 - Vehicle Image (Add/Edit Vehicle): the plain file box is replaced by an **Add Image / Replace Image** button that opens the same sheet; the picture is kept until Save (VEH_PHOTO).
 - Test evidence: TESTS/test_f30rc3.py.
+
+## F30-RC4 additions
+
+- Ronn: choosing Other for Location or Provider and adding an Other value made the screen flicker constantly.
+- Cause: focusPlace() (RC26 keyboard placement) tried to move the Other pop-up's text box by scrolling the whole page; the pop-up is fixed, so it never moved, iOS scrolled back, the scroll event ran focusPlace() again — an endless loop.
+- Fix: focusPlace() never scrolls the whole page, and leaves fields in small pop-ups (outside #app and the receipt sheet) to the phone. When the keyboard closes the page is put back at the top. While typing, the Other pop-up sits at the top of the screen, above the keyboard.
+- Test evidence: TESTS/test_f30rc4.py (loop reproduced on rc3: 24 page moves in 2 s; rc4: 0; form fields still scroll into place) + test_f30rc3.py 17/17.

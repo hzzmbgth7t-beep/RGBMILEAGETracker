@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v2.1.6l-wc10-f30-rc4 — 2026-12-24
+
+- Built from `v2.1.6l-wc10-f30-rc3` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).
+- Fixed: typing a new value in the Other pop-up (Location, Provider and other drop-down lists) made the screen flicker. The pop-up now stays still at the top of the screen while the keyboard is open.
+
 ## v2.1.6l-wc10-f30-rc3 — 2026-12-24
 
 - Built from `v2.1.6l-wc10-f30-rc2` (release candidate; accepted baseline remains `v2.1.6l-wc10-f29`).
